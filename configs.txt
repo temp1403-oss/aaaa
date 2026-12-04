@@ -44,6 +44,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.176:8
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#0026 | 🇳🇱 Netherlands | [168ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#0028 | 🇳🇱 Netherlands | [178ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#0030 | 🇳🇱 Netherlands | [179ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ==@130.49.189.158:43558#0040 | 🇦🇱 Albania | [199ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.214:8080#0045 | 🇳🇱 Netherlands | [214ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.203:8080#0054 | 🇳🇱 Netherlands | [225ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.211:8080#0058 | 🇳🇱 Netherlands | [233ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
