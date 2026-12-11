@@ -1,3 +1,4 @@
-ss://YWVzLTI1Ni1nY206WTQySjBwbUdDdjF5TU1vNA==@104.164.48.249:8388#0173 | 🇺🇸 United States | [538ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9#0246 | 🇭🇰 Hong Kong | [1552ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?type=grpc&security=tls&fp=firefox&sni=it.amplik.net&serviceName=grpc#0580 | 🇷🇺 Russia | [1590ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://df642a11-42ac-44ab-90f4-31465a126698@153.76.190.32:2083?security=tls&sni=onecloudstream.com&alpn=http%2F1.1&fp=firefox&type=ws&path=%2Fvless-ws#0012 | 🇨🇿 Czechia | [166ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?type=grpc&security=tls&fp=firefox&sni=it.amplik.net&serviceName=grpc#0241 | 🇷🇺 Russia | [518ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=127.0.0.1#0104 | 🇭🇰 Hong Kong | [900ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://5209dc4c-3e94-4f86-9275-96e0dc89ab3e@de-new.datanode-internal.net:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=r6lN34m1nN-xQZ458j5NPD5xJ3_QBF2bGzY4KJEo4ic&security=reality&sid=abbcd128&sni=openwrt.lan&type=tcp#0658 | 🇩🇪 Germany | [4339ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
