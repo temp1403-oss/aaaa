@@ -1,3 +1,4 @@
-hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=127.0.0.1#0104 | 🇭🇰 Hong Kong | [900ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?type=grpc&security=tls&fp=firefox&sni=it.amplik.net&serviceName=grpc#0241 | 🇷🇺 Russia | [518ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=24c-48cf-8-de-d.vitaminp.ir&fp=chrome&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#DE%E3%80%90%E9%AB%98%E9%80%9F%E8%8A%82%E7%82%B9%EF%BC%9Ahttps%3A//vip.a3f.xyz%E3%80%9139
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.196.125.99:443#0004 | 🇩🇪 Germany | [123ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9#0091 | 🇭🇰 Hong Kong | [872ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?type=grpc&security=tls&fp=firefox&sni=it.amplik.net&serviceName=grpc#0252 | 🇷🇺 Russia | [714ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMTmM5aC80TkE5UTZaSE5lWUhvVDVYL2ZSOWFvRTlLUVIxU1doVkRIQm9nPQ==@130.49.189.158:43558#0025 | 🇦🇱 Albania | [159ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
