@@ -1,3 +1,4 @@
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0=@13.39.242.163:443#0147 | 🇫🇷 France | [412ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9#0081 | 🇭🇰 Hong Kong | [893ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@45.198.0.190:2224?security=reality&pbk=YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0&sid=cd&fp=randomized&sni=www.nvidia.com&flow=xtls-rprx-vision#0086 | 🇵🇱 Poland | [269ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkVENpVEZuei9QNU1kMkZTYUJCUUdoTzVCVXh6eGZFSzE1S1JyUjVkMUNrPQ@130.49.189.158:43558#0017 | 🇦🇱 Albania | [149ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9#0081 | 🇭🇰 Hong Kong | [893ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
