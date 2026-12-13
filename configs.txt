@@ -1,6 +1,5 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplQ1VzMW4zYjJGaDliNldBVHZrTklMTEJ6WWJydVFfWA@uk.fusetea.ir:154#IE   SHADOWSOCKS-TCP-NTLS - Enet Communications LIMITED  78.18.9.17
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.34.67:443#IE   SHADOWSOCKS-TCP-NTLS - AMAZON-02  34.245.34.67
-vless://753c69a3-c2c5-42fc-b212-d65be44eff11@clash.zehh.de5.net:443?flow=xtls-rprx-vision&fp=chrome&host=gateway.icloud.com&path=/&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&security=reality&sid=c5265be9bcd5c30c&sni=gateway.icloud.com&type=tcp#0398 | 🇺🇸 United States | [1591ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@52.17.41.3:443#0216 | 🇮🇪 Ireland | [3589ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9#0077 | 🇭🇰 Hong Kong | [862ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplR0tEUXhmM1RDOWVabGV4N3VMbGg4MzRzSi8wMFp1QlFtbDNTTFQ3TStvPQ@130.49.189.158:43558#0142 | 🇦🇱 Albania | [711ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@87.242.94.130:7452?type=tcp&security=reality&sni=passport.yandex.ru&fp=firefox&flow=xtls-rprx-vision&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&sid=190c27ae5f2e4d2c#RU   VLESS-TCP-RLT - Cloud.ru  87.242.94.130
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.34.67:443#0086 | 🇮🇪 Ireland | [333ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://753c69a3-c2c5-42fc-b212-d65be44eff11@clash.zehh.de5.net:443?flow=xtls-rprx-vision&fp=chrome&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&security=reality&sid=c5265be9bcd5c30c&sni=gateway.icloud.com&type=tcp#0272 | 🇺🇸 United States | [713ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9#0087 | 🇭🇰 Hong Kong | [855ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkVENpVEZuei9QNU1kMkZTYUJCUUdoTzVCVXh6eGZFSzE1S1JyUjVkMUNrPQ@130.49.189.158:43558#0224 | 🇦🇱 Albania | [5500ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
