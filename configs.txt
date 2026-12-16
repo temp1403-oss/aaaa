@@ -1,5 +1,12 @@
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.9.165.141:443#0154 | 🇬🇧 United Kingdom | [424ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.122.186.18:19999#0139 | 🇺🇸 United States | [401ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?sni=www.cloudflare.com&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY&insecure=1#0061 | 🇸🇬 Singapore | [827ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@3.8.101.50:443#0210 | 🇬🇧 United Kingdom | [615ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9#0067 | 🇭🇰 Hong Kong | [868ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.122.186.18:19999#0101 | 🇺🇸 United States | [355ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.9.165.141:443#0203 | 🇬🇧 United Kingdom | [657ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?sni=www.cloudflare.com&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY&insecure=1#0080 | 🇸🇬 Singapore | [864ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.158.197:18888?#0179 | 🇸🇬 Singapore | [532ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206ZlowSkNvU05JemxhVmJQaTI3SnRYTVpjemJLbmFsSVZBbWtXcHZBbE1NVT06SUxReEd2d29jbk9Zb29TeFBXOW9OcjVyN3NISTZtN1MwMDVpeFBkR04vUT0@193.58.119.99:3023#AE   SHADOWSOCKS-TCP-NTLS  193.58.119.99
+hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=152.32.254.68#0083 | 🇭🇰 Hong Kong | [897ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.190.64:19999#0142 | 🇬🇧 United Kingdom | [420ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://cf2bc205-93c8-4243-bbdb-a6509e9ff9a1@46.243.234.136:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=D5O4nlmn8d3r2okzJyMjbxeXzsKTrVSuaCEs-Q8e3j0&security=reality&sid=4d3068f7578dd33d&sni=1e1147c9036e4cbd9894dd6f08fd9574.l7.invalid&spx=%2F&type=raw#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D%20CDN
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@3.8.101.50:443#0265 | 🇬🇧 United Kingdom | [1486ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.215:19999#0135 | 🇺🇸 United States | [404ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@3.251.73.178:443#0205 | 🇮🇪 Ireland | [669ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplR0tEUXhmM1RDOWVabGV4N3VMbGg4MzRzSi8wMFp1QlFtbDNTTFQ3TStvPQ@130.49.189.158:43558#0127 | 🇦🇱 Albania | [388ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
