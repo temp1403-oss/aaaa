@@ -1,17 +1,13 @@
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@63.32.56.237:443#0382 | 🇮🇪 Ireland | [213ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@34.248.221.182:443#0355 | 🇮🇪 Ireland | [199ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@18.194.239.81:443#0246 | 🇩🇪 Germany | [178ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
 vless://cce7ed72-0d9a-47db-82ea-f25ee5ebbf58@aws7.ir-learn.com:443?encryption=none&security=tls&type=ws&sni=aws7.ir-learn.com&fp=chrome&alpn=http/1.1&path=/Cpanel/api/logs/key999s6ef6sef545ef3sef32se3fse2ffef63646565656565#0659 | 🇩🇪 Germany | [285ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.5.163:19999#0853 | 🇺🇸 United States | [531ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.57.136:443?flow=xtls-rprx-vision&security=reality&sni=erast-gold.ru&fp=firefox&pbk=3ShDk3Yz-RAAJ3XxyS3OTKFb2HPMIL5VQAIk8VHl6zI&sid=a04f1b8f7b18d3cb&encryption=none&type=tcp#1331 | 🇺🇸 United States | [873ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.157:19999#0548 | 🇺🇸 United States | [440ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@155.117.141.9:19999#1032 | 🇸🇬 Singapore | [716ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.128.66.100:19999#0772 | 🇺🇸 United States | [499ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.182.139:19999?udp=1#0922 | 🇺🇸 United States | [575ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://d314c3c7-b8a1-4353-8266-3f5396146e4f@82.202.157.252:443?security=tls&flow=xtls-rprx-vision&sni=kz.greatecloud.com&fp=firefox#%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%20%7C%20%5B%2ACIDR%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMTmM5aC80TkE5UTZaSE5lWUhvVDVYL2ZSOWFvRTlLUVIxU1doVkRIQm9nPQ==@130.49.189.158:43558#0162 | 🇷🇺 Russia | [158ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@169.197.140.219:19999#0879 | 🇺🇸 United States | [542ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@87.229.48.9:19999#1033 | 🇸🇬 Singapore | [717ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.18:19999#0962 | 🇺🇸 United States | [623ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.117:19999#0079 | 🇳🇱 Netherlands | [130ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6a0s0aVRCRjlTVUR0dmNtMEhFbmVvdEJxQWZGMzh3ajZRUjFKZG9qKzR5OD0=@63.33.189.80:443#0284 | 🇮🇪 Ireland | [185ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.18:19999#0962 | 🇺🇸 United States | [623ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@169.197.140.219:19999#0879 | 🇺🇸 United States | [542ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.182.139:19999?udp=1#0922 | 🇺🇸 United States | [575ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.5.163:19999#0853 | 🇺🇸 United States | [531ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.157:19999#0548 | 🇺🇸 United States | [440ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.128.66.100:19999#0772 | 🇺🇸 United States | [499ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@155.117.141.9:19999#1032 | 🇸🇬 Singapore | [716ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.117:19999#0079 | 🇳🇱 Netherlands | [130ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30@357923c29b.xorvia.ir:443?encryption=none&security=tls&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=ohe34b.qevdul.ir&fp=chrome&alpn=h2%2Chttp%2F1.1#1201 | 🇺🇸 United States | [713ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@87.229.48.9:19999#1033 | 🇸🇬 Singapore | [717ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://b9ec45d9-0e0e-41e7-9807-937eebe982fd@gr2.devmixa.ir:18139?type=tcp&security=reality&sni=play.google.com&fp=firefox&flow=xtls-rprx-vision&pbk=vyPK3J9-0mxe6Qk_SH--oJHR3r7Zzqzl3K9aQoVOo30&sid=3dc509d2bae69071#DE   VLESS-TCP-RLT - AMAZON-02  3.65.218.114
