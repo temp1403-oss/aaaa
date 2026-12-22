@@ -1,8 +1,9 @@
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bE9Qbmx4cWpVNlJwTm5KVnF3d2VWQ0g4L2RRSytMTzgxOWx2Wm1Say9KST0@54.154.30.113:443#0359 | 🇮🇪 Ireland | [206ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cVE0a3BsYWlmUFdrd04zRjl6UkRQYlh6dVQ3MllrVG0wZmFzUFIzdW9Vdz0@34.240.134.106:443?#0401 | 🇮🇪 Ireland | [219ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.17.85:19999#0812 | 🇺🇸 United States | [484ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@18.184.180.40:443#0169 | 🇩🇪 Germany | [157ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6SC9yeGNUTk4vTlNtU2cvZ3A5Zi9DZWltcUhQa291eDZsYlgwT2JZRFV0QT0@3.250.14.174:443#0412 | 🇮🇪 Ireland | [224ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0=@13.38.88.146:443#0285 | 🇫🇷 France | [186ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@109.104.152.52:19999#1062 | 🇺🇸 United States | [595ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@204.12.213.66:19999#1051 | 🇺🇸 United States | [566ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@18.184.180.40:443#0269 | 🇩🇪 Germany | [183ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206QXN3OFJHZjBQbDZQTEU4Vg==@192.124.175.48:8388?udp=1#0015 | 🇫🇷 France | [97ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0=@13.38.88.146:443#0474 | 🇫🇷 France | [338ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@109.104.152.52:19999#1076 | 🇺🇸 United States | [579ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6SC9yeGNUTk4vTlNtU2cvZ3A5Zi9DZWltcUhQa291eDZsYlgwT2JZRFV0QT0@3.250.14.174:443#0359 | 🇮🇪 Ireland | [206ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bE9Qbmx4cWpVNlJwTm5KVnF3d2VWQ0g4L2RRSytMTzgxOWx2Wm1Say9KST0@54.154.30.113:443#0433 | 🇮🇪 Ireland | [253ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@204.12.213.66:19999#1069 | 🇺🇸 United States | [570ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cVE0a3BsYWlmUFdrd04zRjl6UkRQYlh6dVQ3MllrVG0wZmFzUFIzdW9Vdz0@34.240.134.106:443?#0396 | 🇮🇪 Ireland | [219ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.17.85:19999#0852 | 🇺🇸 United States | [487ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
