@@ -1,8 +1,6 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.211.121.68:19999#0892 | 🇺🇸 United States | [535ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.17.85:19999#0671 | 🇺🇸 United States | [473ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6SW14MlIrY3FzbUVpem9GQ2FhVFJrSWtmdHltRjJ5ekFrY0sxN2lETzMyYz0@108.131.1.237:443#0445 | 🇮🇪 Ireland | [378ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.251.60.67:19999#0778 | 🇺🇸 United States | [499ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@18.130.249.197:443#1196 | 🇬🇧 United Kingdom | [1577ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6emhodFVnOGV4dzJUeHNRYms1YXU3S0MyVURSK0g3TndId0Jvak9QWXdtMD0@51.170.180.118:45819#0052 | 🇳🇱 Netherlands | [133ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@109.104.152.52:19999#0967 | 🇺🇸 United States | [599ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bE9Qbmx4cWpVNlJwTm5KVnF3d2VWQ0g4L2RRSytMTzgxOWx2Wm1Say9KST0@54.154.30.113:443#1192 | 🇮🇪 Ireland | [1510ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://1798449136%3A4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AeegxCTkvj8Go8eBjADsyWdKtLR37V7rjCujzjESokc0@84.38.185.57:36117?security=tls&obfs=salamander&obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d&insecure=1&allowInsecure=1&sni=us3.lumacache.com#0096 | 🇷🇺 Russia | [1455ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.211.121.68:19999#0892 | 🇺🇸 United States | [535ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6emhodFVnOGV4dzJUeHNRYms1YXU3S0MyVURSK0g3TndId0Jvak9QWXdtMD0@51.170.180.118:45819#0052 | 🇳🇱 Netherlands | [133ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
