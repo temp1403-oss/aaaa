@@ -1,3 +1,4 @@
-hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=152.32.254.68#0043 | 🇭🇰 Hong Kong | [1151ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.17.99:19999#0280 | 🇺🇸 United States | [502ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.17.99:19999#0668 | 🇺🇸 United States | [489ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=152.32.254.68#0038 | 🇭🇰 Hong Kong | [1045ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
 vless://cb8fd472-0929-41de-90f4-96da14bd3347@connect.vexvpn.dynv6.net:443?type=tcp&security=reality&sni=www.samsung.com&fp=chrome&pbk=xGIjhzZ-t-Jat1UobCUXsttv27RClKQoFXSgTn-GoSk&sid=3ff00334#DE   VLESS-TCP-RLT - TerraTransit AG  185.194.38.172
+vless://8fa3d4cb-35eb-4cae-96f1-3180ee30c44f@p11real2.greewebservices.ir:1030?encryption=none&fp=chrome&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&security=reality&sid=9b60d3&sni=play.googleapis.com&type=tcp#0909 | 🇧🇬 Bulgaria | [1239ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
