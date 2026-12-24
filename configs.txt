@@ -1,6 +1,1 @@
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.199.146.199:443#0501 | 🇩🇪 Germany | [364ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.17.99:19999#0681 | 🇺🇸 United States | [479ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.99.82.78:19999#0765 | 🇺🇸 United States | [497ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MUQ1WDh1YWxpSi9jZS8zK3dnY0tBU1psaitPQzd6SW9IWVVVa1R1UTNOOD0=@54.247.210.198:443#0758 | 🇮🇪 Ireland | [496ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://d2e1a891-a9ee-48da-92ed-4b0155e2561a@fdn5.code-academy.ir:8080?type=tcp&security=reality&sni=tgju.org&fp=firefox&flow=xtls-rprx-vision&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60#DE   VLESS-TCP-RLT - Hetzner Online GmbH  49.12.112.227
-vless://d2e1a891-a9ee-48da-92ed-4b0155e2561a@fdn8.gmax12.ir:8080?type=tcp&security=reality&sni=tgju.org&fp=firefox&flow=xtls-rprx-vision&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60#DE   VLESS-TCP-RLT - Hetzner Online GmbH  5.75.223.166
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.99.82.78:19999#0793 | 🇺🇸 United States | [502ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
