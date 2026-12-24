@@ -1,6 +1,2 @@
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@3.70.248.44:443#0045 | 🇩🇪 Germany | [149ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://d2e1a891-a9ee-48da-92ed-4b0155e2561a@fdn8.gmax12.ir:8080?type=tcp&security=reality&sni=tgju.org&fp=firefox&flow=xtls-rprx-vision&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60#DE   VLESS-TCP-RLT - Hetzner Online GmbH  5.75.223.166
-vless://d2e1a891-a9ee-48da-92ed-4b0155e2561a@fdn5.code-academy.ir:8080?type=tcp&security=reality&sni=tgju.org&fp=firefox&flow=xtls-rprx-vision&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60#DE   VLESS-TCP-RLT - Hetzner Online GmbH  49.12.112.227
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cE9BekVrNFVSaUhvY1k3ZGhKT3lzWWU1RS95SDkzNnEzMllUWm1kSmlNdz0=@34.240.16.13:443#0544 | 🇮🇪 Ireland | [354ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.17.99:19999#0710 | 🇺🇸 United States | [485ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.99.82.78:19999#0636 | 🇺🇸 United States | [464ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.17.99:19999#0637 | 🇺🇸 United States | [468ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.99.82.78:19999#0685 | 🇺🇸 United States | [478ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
