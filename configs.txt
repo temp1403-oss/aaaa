@@ -1,3 +1,5 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.99.82.78:19999#0631 | 🇺🇸 United States | [453ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://NL2026hy@147.45.149.88:8443?obfs=salamander&obfs-password=SalamanderNL2026&sni=nl.nobelchat.ru#0007 | 🇳🇱 Netherlands | [221ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.83:19999#0313 | 🇨🇭 Switzerland | [211ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.83:19999#0198 | 🇨🇭 Switzerland | [186ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://b950acc2-e915-4ab3-81eb-ad8e89617cdb@nln.nnexa.org:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=nln.nnexa.org&fp=firefox&pbk=S-hLXBmu3sEZM8ANmrm-rHsAx7W7pXSNFzXkfe1zNXE&sid=82c38fb58ebae897#0437 | 🇫🇮 Finland | [267ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://NL2026hy@147.45.149.88:8443?obfs=salamander&obfs-password=SalamanderNL2026&sni=nl.nobelchat.ru#0025 | 🇳🇱 Netherlands | [276ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.157:19999#0559 | 🇺🇸 United States | [441ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://b918465f-b4b1-412e-a4a6-34f620f3d864@64.49.28.245:39001?flow=xtls-rprx-vision&fp=firefox&pbk=tVVpGxbyMGeUMxrhx_S2entEeCX5-sJXB3tayFnbnBY&security=reality&sid=520e5c77&sni=crates.io&type=tcp#0718 | 🇺🇸 United States | [541ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
