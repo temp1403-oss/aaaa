@@ -1,6 +1,6 @@
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.195.126.1:443#0022 | 🇩🇪 Germany | [126ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.83:19999#0550 | 🇨🇭 Switzerland | [225ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.251.61.184:19999#1076 | 🇺🇸 United States | [500ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hy2://NL2026hy@147.45.149.88:8443?obfs=salamander&obfs-password=SalamanderNL2026&sni=nl.nobelchat.ru#0022 | 🇳🇱 Netherlands | [225ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206djZnN1lpeWRWVU5Qczg5VGM4eE1zV3N3dkNMd3FnSlFIR092K2tOdzhTND0=@193.233.88.87:16012#1230 | 🇷🇺 Russia | [568ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-vless://fe876520-8b52-4e60-b7be-3b41fb2e4c9f@fdn7.code-academy.ir:8080?type=tcp&security=reality&sni=tgju.org&fp=firefox&flow=xtls-rprx-vision&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60#DE   VLESS-TCP-RLT  5.222.241.204
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6ZENiN2tBN1puU3F2cFJpaDluUHJLWEVrK1ZMeHBvblhjYURsc3c5Z25Ubz0=@34.245.200.160:443#0531 | 🇮🇪 Ireland | [225ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.251.61.184:19999#0942 | 🇺🇸 United States | [474ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://NL2026hy@147.45.149.88:8443?obfs=salamander&obfs-password=SalamanderNL2026&sni=nl.nobelchat.ru#0012 | 🇳🇱 Netherlands | [213ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.83:19999#0195 | 🇨🇭 Switzerland | [170ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.195.126.1:443#0139 | 🇩🇪 Germany | [161ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206djZnN1lpeWRWVU5Qczg5VGM4eE1zV3N3dkNMd3FnSlFIR092K2tOdzhTND0=@193.233.88.87:16012#0968 | 🇷🇺 Russia | [479ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
