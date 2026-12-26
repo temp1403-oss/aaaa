@@ -1,2 +1,1 @@
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.57.86:443#0711 | 🇩🇪 Germany | [437ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.80.18:443#0559 | 🇩🇪 Germany | [372ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hy2://NL2026hy@147.45.149.88:8443?obfs=salamander&obfs-password=SalamanderNL2026&sni=nl.nobelchat.ru#0035 | 🇳🇱 Netherlands | [560ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
