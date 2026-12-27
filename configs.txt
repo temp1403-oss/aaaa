@@ -1,5 +1,7 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxVHNJRFA0dkgyV0hfMXRLUm9paElEaU1rNDhJUERhQg@pishshot.fusetea.ir:2222#1342 | 🇮🇷 Iran, Islamic Republic of | [686ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMjAyLjUwLjI1My4xMjY6Mjk5OQ==#0450 | 🇮🇹 Italy | [192ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.95.68:19999#0923 | 🇺🇸 United States | [475ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.48.26:19999#0704 | 🇺🇸 United States | [431ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@186.190.215.72:19999#0271 | 🇨🇭 Switzerland | [173ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://d8dae5bb-3e09-43d4-a04f-da224cb80486@fdn5.code-academy.ir:8080?type=tcp&security=reality&sni=tgju.org&fp=firefox&flow=xtls-rprx-vision&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60#DE   VLESS-TCP-RLT - Hetzner Online GmbH  49.12.112.227
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@186.190.215.72:19999#0287 | 🇨🇭 Switzerland | [173ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://8b052727-f424-4507-99b2-c4c2ff59bdf7@176.108.240.74:2055?security=reality&encryption=none&sni=site.ya-go.online&pbk=mNDyZJHMijRFBB2iJELDQ-t98-mplslLYD6zhRlezAM&sid=5fe09cd60df21c41&type=grpc&serviceName=sonya-grpc&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20%5B%2ACIDR%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMjAyLjUwLjI1My4xMjY6Mjk5OQ==#0482 | 🇮🇹 Italy | [189ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://d8dae5bb-3e09-43d4-a04f-da224cb80486@fdn2.code-academy.ir:8080?type=tcp&security=reality&sni=tgju.org&fp=firefox&flow=xtls-rprx-vision&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60#DE   VLESS-TCP-RLT  5.222.244.11
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.95.68:19999#0841 | 🇺🇸 United States | [461ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://d8dae5bb-3e09-43d4-a04f-da224cb80486@ona.cryo-networks.com:443?type=tcp&security=reality&sni=graphs.4cdn.de&fp=edge&flow=xtls-rprx-vision&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60#DE   VLESS-TCP-RLT  62.238.73.139
