@@ -1,7 +1,11 @@
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6NE55bGFZcEZUUkVkT3VocWh5QWM2TUlZMDhES2w1Zjg2dmlvQ2ZSYUJwVT0@34.248.99.31:443#IE   SHADOWSOCKS-TCP-NTLS - AMAZON-02  34.248.99.31
+vless://fc66f21f-419c-41ff-8753-2c4c96a29dfd@157.90.163.56:443?path=%2F&security=tls&encryption=none&insecure=0&host=nam.node-37.ir&fp=chrome&type=ws&allowInsecure=0&sni=nam.node-37.ir#0665 | 🇩🇪 Germany | [285ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.2:19999#0708 | 🇺🇸 United States | [434ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6WDNCS0djeFVnSFlLVGhEc3lvY2pEMmtTRFJPVm5sMi9SSDY5L3V6TEg1OD0@34.241.106.94:443#0596 | 🇮🇪 Ireland | [274ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6c24yMlpwTGRiTmtwVFRmV2o0MThLUFdzWmxKZVF2RXdaOGpNUUxSZkZFVT0@54.247.58.183:443#0639 | 🇮🇪 Ireland | [387ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6TjFuZmREaGg2cVI1Z2tndi96K0FCMHJVMnQzemtLRE0ydlNXUTJrSzRhVT0@108.131.254.105:443#IE   SHADOWSOCKS-TCP-NTLS - AMAZON-02  108.131.254.105
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6c24yMlpwTGRiTmtwVFRmV2o0MThLUFdzWmxKZVF2RXdaOGpNUUxSZkZFVT0@54.247.58.183:443#IE   SHADOWSOCKS-TCP-NTLS - AMAZON-02  54.247.58.183
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6YjMwVlpMbzkwSjZrNXl2ZE5ySkVXdU1FV0x4N0JpZUJ0MzA0YUk5bVR5bz0@34.243.27.88:443#IE   SHADOWSOCKS-TCP-NTLS - AMAZON-02  34.243.27.88
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6WDNCS0djeFVnSFlLVGhEc3lvY2pEMmtTRFJPVm5sMi9SSDY5L3V6TEg1OD0@34.241.106.94:443#IE   SHADOWSOCKS-TCP-NTLS - AMAZON-02  34.241.106.94
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6TjFuZmREaGg2cVI1Z2tndi96K0FCMHJVMnQzemtLRE0ydlNXUTJrSzRhVT0@52.31.255.135:443#IE   SHADOWSOCKS-TCP-NTLS - AMAZON-02  52.31.255.135
 vless://43ab666c-5c3b-45d3-bfff-737576131088@tr.cactushub.cdnless.com:19393?type=tcp&security=reality&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=VnQ8M-BdBdWQVdHh94GRaf9aaTHQcXgxgmJZSAog4Fg&sid=28a76103febc4287#IR   VLESS-TCP-RLT - Dade Samane Fanava Company (PJS)  78.157.36.59
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6YjMwVlpMbzkwSjZrNXl2ZE5ySkVXdU1FV0x4N0JpZUJ0MzA0YUk5bVR5bz0@34.243.27.88:443#0606 | 🇮🇪 Ireland | [290ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://f2f2babb-3e76-46a1-bdf5-5a820ba8e97b@48.102.146.201:443?security=tls&sni=site.docklaneops.xyz&alpn=h2&fp=firefox&type=grpc&serviceName=1ae7ea2a8adf#0654 | 🇩🇪 Germany | [278ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://62042f4d-edda-48f7-9988-6e4e99c2ee2b@91.108.249.147:8080?type=raw&security=reality&flow=xtls-rprx-vision&fp=safari&pbk=rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs&sid=4cc13b9ea2272f0e&sni=igra.njservice.ru#0989 | 🇵🇱 Poland | [607ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMQ3Zwcy0xOTktMTY4LTEzNi0xOTMtYmFrODQ0Mw@49.51.39.148:443#1381 | 🇺🇸 United States | [671ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6NE55bGFZcEZUUkVkT3VocWh5QWM2TUlZMDhES2w1Zjg2dmlvQ2ZSYUJwVT0@34.248.99.31:443#0566 | 🇮🇪 Ireland | [229ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
