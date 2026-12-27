@@ -1,3 +1,6 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxVHNJRFA0dkgyV0hfMXRLUm9paElEaU1rNDhJUERhQg@pishshot.fusetea.ir:2222#1286 | 🇮🇷 Iran, Islamic Republic of | [687ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@186.190.215.72:19999#0268 | 🇨🇭 Switzerland | [177ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.197.141.149:19999#0670 | 🇺🇸 United States | [439ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxVHNJRFA0dkgyV0hfMXRLUm9paElEaU1rNDhJUERhQg@pishshot.fusetea.ir:2222#1342 | 🇮🇷 Iran, Islamic Republic of | [686ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.95.68:19999#0923 | 🇺🇸 United States | [475ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.48.26:19999#0704 | 🇺🇸 United States | [431ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMjAyLjUwLjI1My4xMjY6Mjk5OQ==#0450 | 🇮🇹 Italy | [192ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9@fr.puflino.com:443?encryption=none&type=tcp&security=tls&sni=fr.feistyfawn.org&fp=edge&alpn=h2%2Chttp%2F1.1#0783 | 🇧🇪 Belgium | [309ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@186.190.215.72:19999#0271 | 🇨🇭 Switzerland | [173ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
