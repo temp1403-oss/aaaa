@@ -1,3 +1,4 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@109.104.152.101:19999#1453 | 🇺🇸 United States | [594ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://ae35dcfe-cc95-4f17-bcf6-e402a36fc3af@192.144.78.239:8443?obfs=salamander&obfs-password=7a8263d549b8c5dad3c00054d088653e&sni=vpn-rating.space#0029 | 🇵🇱 Poland | [274ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
-hysteria2://ae35dcfe-cc95-4f17-bcf6-e402a36fc3af@79.98.37.253:8443?obfs=salamander&obfs-password=8be36a5c88bb383fc519239c2bb92bba&sni=vpn-rating.space#0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@109.104.152.101:19999#1137 | 🇺🇸 United States | [615ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://ae35dcfe-cc95-4f17-bcf6-e402a36fc3af@79.98.37.253:8443?obfs=salamander&obfs-password=8be36a5c88bb383fc519239c2bb92bba&sni=vpn-rating.space#0011 | 🇪🇪 Estonia | [212ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+hysteria2://ae35dcfe-cc95-4f17-bcf6-e402a36fc3af@192.144.78.239:8443?obfs=salamander&obfs-password=7a8263d549b8c5dad3c00054d088653e&sni=vpn-rating.space#0028 | 🇵🇱 Poland | [304ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://5185fcad-cc95-4b7e-8691-fe4136a07878@ajilkhoob.ir:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&encryption=none&type=ws&security=tls&path=/&host=ajilkhoob.ir&sni=ajilkhoob.ir&alpn=http/1.1&fp=chrome#1043 | 🇮🇷 Iran, Islamic Republic of | [650ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
