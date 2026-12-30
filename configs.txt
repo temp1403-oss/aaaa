@@ -1,1 +1,1 @@
-vless://06285b43-b428-4512-9e49-715154406d4a@escdn-a1.msemse.ru:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=cache2-mad1.steamcontent.com&fp=firefox&pbk=6Rsny92BIrTdJ5B-ulcFeBkVpMkRvhygYUKgqjyowGc&sid=3934f1af744c49b9#1173 | 🇪🇸 Spain | [427ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://60eb3f4c-c547-40f4-802c-46579e9873ad@edge.shadowshine.cc:443?flow=xtls-rprx-vision&type=raw&security=tls&sni=ne.shadownet.pro&alpn=h2%2Chttp%2F1.1&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
