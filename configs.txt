@@ -1,2 +1,3 @@
 hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&sni=152.32.254.68&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9#%E1%B4%9B%E1%B4%87%CA%9F%E1%B4%87%C9%A2%CA%80%E1%B4%80%E1%B4%8D%20%C9%AA%E1%B4%85%20%3D%20%40%EA%9C%B0xx%C9%B4%E1%B4%87%E1%B4%9B%F0%9F%8D%87
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206MlBxMjJ4NGtDd01xVURkWXR0cnUyR0YyZkFPNFJxNkJRWmNGVGw0RmErND0=@dc.goharirad.sbs:55315#0263 | 🇩🇪 Germany | [175ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206MlBxMjJ4NGtDd01xVURkWXR0cnUyR0YyZkFPNFJxNkJRWmNGVGw0RmErND0=@dc.goharirad.sbs:55315#0287 | 🇩🇪 Germany | [172ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
+vless://9774eab2-cd59-4020-9dbc-9d8947a6ecef@1565446e5c.xorvia.ir:443?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=static.214.145.90.157.clients.your-server.de&type=tcp#0749 | 🇩🇪 Germany | [258ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg
